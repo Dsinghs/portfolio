@@ -320,17 +320,21 @@ body {
 
 
 /* -------------------------- header css ----------------------  */
-
+.ds-header-block {
+    position: relative;
+    background: #fff;
+    box-shadow: 1px 4px 10px 1px rgb(44 48 81 / 20%);
+}
 .ds-header-block {
     position: relative;
 }
 
 .ds-header-block nav.navbar {
     position: relative;
-    margin: 5px 0 0;
-    background: #fff;
-    border-radius: 4px;
-    box-shadow: 1px 4px 10px 1px rgb(44 48 81 / 20%);
+    margin: 0;
+    /* background: #fff; */
+    /* border-radius: 4px; */
+    /* box-shadow: 1px 4px 10px 1px rgb(44 48 81 / 20%); */
     padding: 0;
 }
 
@@ -358,7 +362,7 @@ body {
     font-family: "Josefin Sans", sans-serif;
     letter-spacing: 0.2px;
     font-size: 14px;
-    padding: 6px 18px;
+    padding: 10px 16px;
     text-align: center;
     transition: .5s;
     line-height: 22px;
@@ -507,10 +511,12 @@ body {
 }
 
 .ds-home-block .ds-information-block h4 {
-    font-size: 20px;
+    font-size: 16px;
     position: relative;
     margin-bottom: 16px;
     display: inline-block;
+    line-height: 26px;
+    font-weight: 400;
 }
 
 .ds-home-block .ds-information-block .ds-bthGroup-block {
@@ -1434,10 +1440,15 @@ transition: 1.5s;
     align-items: center;
     justify-content: center;
     position: relative;
+    min-height: 260px;
+    object-fit: cover;
+    height: 200px;
 }
 
 .ds-portfolio-block .ds-skills-item .ds-iconbox img {
     width: 100%;
+    height: 100%;
+    object-fit: cover;
 }
 
 .ds-portfolio-block .ds-skills-item .ds-text {
